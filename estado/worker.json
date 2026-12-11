@@ -1,17 +1,17 @@
 {
   "codigo": 0,
   "espejosIpListas": 1,
-  "lastRun": 1796875326140,
+  "lastRun": 1797005053119,
   "listasSinRespuesta": 17,
-  "limpieza": "config/iptv/guide: 0 de 1 · config/iptv/catalog: 0 de 497 · iptv_status: 0 de 1648 · iptv_usage: 0 de 512",
-  "duracionMs": 2522801,
-  "espejosCanales": 360,
+  "limpieza": "config/iptv/guide: 0 de 1 · config/iptv/catalog: 0 de 498 · iptv_status: 0 de 1648 · iptv_usage: 0 de 512",
+  "duracionMs": 2440777,
+  "espejosCanales": 359,
   "tmdbCodigo": 0,
   "catalogosPublicados": 5,
   "by": "worker",
-  "guiaCanales": 361,
+  "guiaCanales": 360,
   "listas": 77,
   "cuentas": 1639,
-  "dia": "2026-12-10",
-  "catalogosFrescos": 98
+  "dia": "2026-12-11",
+  "catalogosFrescos": 90
 }
